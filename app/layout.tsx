@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Outfit } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
+import { DM_Serif_Display } from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({
+const dmSerif = DM_Serif_Display({
   subsets: ["latin"],
-  variable: "--font-outfit",
+  weight: ["400"],
+  variable: "--font-dm-serif",
 });
 
 export const metadata: Metadata = {
@@ -20,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body
-        className={`${outfit.variable} font-sans antialiased bg-black text-white`}
+        className={`${GeistSans.variable} ${dmSerif.variable} font-sans antialiased bg-black text-white`}
       >
         {children}
       </body>

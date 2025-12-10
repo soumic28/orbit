@@ -14,6 +14,10 @@ const config: Config = {
   darkMode: "class",
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-geist-sans)", "sans-serif"],
+        serif: ["var(--font-dm-serif)", "serif"],
+      },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
