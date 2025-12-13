@@ -8,6 +8,8 @@ import { IntelDeckSection } from "@/components/IntelDeckSection";
 import { Pricing } from "@/components/Pricing";
 import { CTA } from "@/components/CTA";
 import { Footer } from "@/components/Footer";
+import { MissionsSection } from "@/components/MissionsSection";
+import { PlanningSection } from "@/components/PlanningSection";
 
 import { TracingBeam } from "@/components/ui/tracing-beam";
 
@@ -18,10 +20,11 @@ export default function Home() {
       <TracingBeam className="px-6">
         <Hero />
         <WhyCrews />
-        <Teams />
+        <FeatureGrid />
         <OperationsSection />
         <IntelDeckSection />
-        <FeatureGrid />
+        <MissionsSection />
+        <PlanningSection />
         <Pricing />
         <CTA />
         <Footer />
