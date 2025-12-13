@@ -23,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body
-        className={`${GeistSans.variable} ${dmSerif.variable} font-sans antialiased bg-black text-white`}
+        className={`${GeistSans.variable} ${dmSerif.variable} font-sans font-light antialiased bg-black text-white`}
       >
         <StarsBackground />
         {children}
