@@ -204,7 +204,7 @@ const SolarSystem = () => {
 
 export const Hero3D = () => {
     return (
-        <div className="w-full h-full flex items-center justify-center relative z-10">
+        <div className="w-full h-full flex items-center justify-center relative z-10 cursor-pointer">
             <Canvas gl={{ antialias: false, toneMapping: THREE.ReinhardToneMapping, toneMappingExposure: 1.5 }}>
                 <PerspectiveCamera makeDefault position={[0, 15, 35]} fov={45} />
                 <Environment preset="city" />
