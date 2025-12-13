@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { motion } from "framer-motion";
+import { BentoGrid, BentoGridItem } from "@/components/ui/bento-grid";
 import {
     Users,
     Zap,
@@ -9,44 +9,55 @@ import {
     Brain,
     Wallet,
 } from "lucide-react";
-import { SpotlightCard } from "@/components/ui/spotlight-card";
 
 const features = [
     {
         title: "Crew-First Architecture",
         description:
             "Forget per-user pricing. Our architecture is built around the Crew unit, allowing you to add unlimited members without billing anxiety.",
-        icon: <Users className="w-6 h-6" />,
+        icon: <Users className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-2",
     },
     {
         title: "Real-Time Engine",
         description:
-            "Live cursors, instant state synchronization, and conflict-free editing. Collaboration that moves as fast as you think, with zero refresh.",
-        icon: <Zap className="w-6 h-6" />,
+            "Live cursors, instant state synchronization, and conflict-free editing. Collaboration that moves as fast as you think.",
+        icon: <Zap className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-1",
     },
     {
         title: "Enterprise Security",
         description:
-            "Role-based access control, secure authentication, and data isolation. Built for mission-critical operations from day one.",
-        icon: <Shield className="w-6 h-6" />,
+            "Role-based access control, secure authentication, and data isolation. Built for mission-critical operations.",
+        icon: <Shield className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-1",
     },
     {
         title: "Operations (Your TaskManager)",
         description:
             "Kanban, Table, and Sprint views. Visual planning with real-time updates across your entire crew.",
-        icon: <Layout className="w-6 h-6" />,
+        icon: <Layout className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-2",
     },
     {
         title: "IntelDeck (Your Crew's Brain)",
         description:
-            "Collaborative knowledge base with real-time editing, version history, and seamless integration with Operations.",
-        icon: <Brain className="w-6 h-6" />,
+            "Collaborative knowledge base with real-time editing, version history, and seamless integration.",
+        icon: <Brain className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-1",
     },
     {
         title: "Simple Mission Budget",
         description:
             "Everything included. One price per crew. No hidden fees or per-seat upgrades.",
-        icon: <Wallet className="w-6 h-6" />,
+        icon: <Wallet className="w-4 h-4 text-neutral-500" />,
+        header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-neutral-200 dark:from-neutral-900 dark:to-neutral-800 to-neutral-100" />,
+        className: "md:col-span-2",
     },
 ];
 
@@ -62,30 +73,18 @@ export const FeatureGrid = () => {
                         Everything you need to manage your projects, documentation, and team in one place.
                     </p>
                 </div>
-
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {features.map((feature, index) => (
-                        <motion.div
-                            key={index}
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.5, delay: index * 0.1 }}
-                        >
-                            <SpotlightCard className="h-full p-8 border-white/10">
-                                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#7b2dff]/10 text-[#7b2dff] group-hover:bg-[#7b2dff]/20 transition-colors">
-                                    {feature.icon}
-                                </div>
-                                <h3 className="mb-2 text-xl font-semibold text-white">
-                                    {feature.title}
-                                </h3>
-                                <p className="text-zinc-400 leading-relaxed">
-                                    {feature.description}
-                                </p>
-                            </SpotlightCard>
-                        </motion.div>
+                <BentoGrid className="max-w-4xl mx-auto md:auto-rows-[20rem]">
+                    {features.map((item, i) => (
+                        <BentoGridItem
+                            key={i}
+                            title={item.title}
+                            description={item.description}
+                            header={item.header}
+                            icon={item.icon}
+                            className={item.className}
+                        />
                     ))}
-                </div>
+                </BentoGrid>
             </div>
         </section>
     );

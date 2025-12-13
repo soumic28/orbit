@@ -5,10 +5,15 @@ import { BackgroundBeams } from "@/components/ui/background-beams";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Hero3D } from "@/components/ui/hero-3d";
+import { Spotlight } from "@/components/ui/spotlight";
 
 export const Hero = () => {
     return (
         <div className="relative w-full h-screen flex items-center justify-center antialiased overflow-hidden">
+            <Spotlight
+                className="-top-40 left-0 md:left-60 md:-top-20"
+                fill="white"
+            />
             {/* 3D Background Layer - Absolute and Uncapped */}
             <div className="absolute inset-y-0 right-0 w-full lg:w-[65%] h-full hidden lg:block z-10">
                 <Hero3D />
