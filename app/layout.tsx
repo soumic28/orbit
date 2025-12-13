@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { DM_Serif_Display } from "next/font/google";
 import "./globals.css";
+import { StarsBackground } from "@/components/ui/stars-background";
 
 const dmSerif = DM_Serif_Display({
   subsets: ["latin"],
@@ -24,6 +25,7 @@ export default function RootLayout({
       <body
         className={`${GeistSans.variable} ${dmSerif.variable} font-sans antialiased bg-black text-white`}
       >
+        <StarsBackground />
         {children}
       </body>
     </html>

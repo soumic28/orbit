@@ -52,7 +52,7 @@ export const SpotlightCard = ({
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
             className={cn(
-                "relative overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]",
+                "relative overflow-hidden rounded-xl border border-white/10 bg-zinc-950 shadow-2xl",
                 className
             )}
         >

@@ -72,7 +72,7 @@ export const FeatureGrid = () => {
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                         >
-                            <SpotlightCard className="h-full p-8 bg-white/5 border-white/10">
+                            <SpotlightCard className="h-full p-8 border-white/10">
                                 <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#7b2dff]/10 text-[#7b2dff] group-hover:bg-[#7b2dff]/20 transition-colors">
                                     {feature.icon}
                                 </div>

@@ -228,7 +228,7 @@ export const Hero3D = () => {
                 <Sparkles count={500} scale={50} size={2} speed={0.2} opacity={0.5} color="#d8b4fe" />
                 <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />
 
-                <EffectComposer disableNormalPass>
+                <EffectComposer>
                     <Bloom luminanceThreshold={1} mipmapBlur intensity={1.5} radius={0.4} />
                 </EffectComposer>
             </Canvas>
