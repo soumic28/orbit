@@ -2,6 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Check, FileText } from "lucide-react";
+import { SpotlightCard } from "@/components/ui/spotlight-card";
 
 export const IntelDeckSection = () => {
     return (
@@ -15,7 +16,10 @@ export const IntelDeckSection = () => {
                     className="order-2 lg:order-1 relative"
                 >
                     <div className="absolute -inset-4 bg-gradient-to-l from-[#7b2dff]/20 to-blue-500/20 rounded-3xl blur-2xl opacity-50" />
-                    <div className="relative rounded-2xl border border-white/10 bg-black/50 backdrop-blur-xl overflow-hidden aspect-video shadow-2xl">
+                    <SpotlightCard
+                        className="relative rounded-2xl border border-white/10 bg-black/50 backdrop-blur-xl overflow-hidden aspect-video shadow-2xl"
+                        spotlightColor="rgba(123, 45, 255, 0.25)"
+                    >
                         {/* Abstract UI Representation */}
                         <div className="absolute inset-0 bg-grid-white/[0.05]" />
                         <div className="flex h-full">
@@ -40,7 +44,7 @@ export const IntelDeckSection = () => {
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </SpotlightCard>
                 </motion.div>
 
                 <motion.div

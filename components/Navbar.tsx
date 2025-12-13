@@ -9,11 +9,11 @@ export const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const navLinks = [
-        { name: "Features", href: "#features" },
-        { name: "Method", href: "#method" },
-        { name: "Customers", href: "#customers" },
-        { name: "Changelog", href: "#changelog" },
-        { name: "Pricing", href: "#pricing" },
+        { name: "Features", href: "/features" },
+        { name: "Story", href: "/story" },
+        { name: "Pricing", href: "/pricing" },
+        { name: "Blog", href: "/blog" },
+        { name: "Support", href: "/support" },
     ];
 
     return (

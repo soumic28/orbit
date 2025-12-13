@@ -1,6 +1,12 @@
 @import "tailwindcss";
 
 @layer base {
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer base {
   :root {
     --background: 0 0% 100%;
     --foreground: 240 10% 3.9%;
@@ -45,5 +51,8 @@
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-dm-serif), serif;
+  }
+  html {
+    scroll-behavior: smooth;
   }
 }

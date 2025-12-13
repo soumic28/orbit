@@ -1,0 +1,81 @@
+﻿
+> orbit@0.1.0 build
+> next build
+
+node.exe :  ΓÜá Warning: Next.js 
+inferred your workspace root, but it may 
+not be correct.
+At C:\Program Files\nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecifi 
+   ed: ( ΓÜá Warning: N...not be correc  
+  t.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComm 
+   andError
+ 
+ We detected multiple lockfiles and 
+selected the directory of 
+C:\Users\soumi\package-lock.json as the 
+root directory.
+ To silence this warning, set 
+`turbopack.root` in your Next.js config, 
+or consider removing one of the 
+lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-re
+ference/config/next-config-js/turbopack#r
+oot-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\soumi\Desktop\orbit\package
+-lock.json
+
+   Γû▓ Next.js 16.0.8 (Turbopack)
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 6.6s
+   Running TypeScript ...
+Failed to compile.
+
+./components/ui/hero-3d.tsx:231:33
+Type error: Type '{ children: Element; 
+disableNormalPass: true; }' is not 
+assignable to type 'IntrinsicAttributes 
+& EffectComposerProps & 
+RefAttributes<EffectComposer>'.
+  Property 'disableNormalPass' does not 
+exist on type 'IntrinsicAttributes & 
+EffectComposerProps & 
+RefAttributes<EffectComposer>'. Did you 
+mean 'enableNormalPass'?
+
+[0m [90m 229 |[39m                 
+[33m<[39m[33mStars[39m 
+radius[33m=[39m{[35m100[39m} 
+depth[33m=[39m{[35m50[39m} 
+count[33m=[39m{[35m5000[39m} 
+factor[33m=[39m{[35m4[39m} 
+saturation[33m=[39m{[35m0[39m} fade 
+speed[33m=[39m{[35m1[39m} 
+[33m/[39m[33m>[39m
+ [90m 230 |[39m
+[31m[1m>[22m[39m[90m 231 |[39m     
+            
+[33m<[39m[33mEffectComposer[39m 
+disableNormalPass[33m>[39m
+ [90m     |[39m                        
+         [31m[1m^[22m[39m
+ [90m 232 |[39m                     
+[33m<[39m[33mBloom[39m luminanceThres
+hold[33m=[39m{[35m1[39m} mipmapBlur 
+intensity[33m=[39m{[35m1.5[39m} 
+radius[33m=[39m{[35m0.4[39m} 
+[33m/[39m[33m>[39m
+ [90m 233 |[39m                 [33m<
+[39m[33m/[39m[33mEffectComposer[39m[
+33m>[39m
+ [90m 234 |[39m             [33m<[39m
+[33m/[39m[33mCanvas[39m[33m>[39m[0
+m
+Next.js build worker exited with code: 1 
+and signal: null
