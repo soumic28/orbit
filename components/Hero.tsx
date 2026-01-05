@@ -10,14 +10,14 @@ import { StarsBackground } from "@/components/ui/stars-background";
 
 export const Hero = () => {
     return (
-        <div className="relative w-full h-screen flex items-center justify-center antialiased overflow-hidden">
+        <div className="relative w-full h-screen flex items-center justify-center antialiased overflow-x-clip">
             <Spotlight
                 className="-top-40 left-0 md:left-60 md:-top-20"
                 fill="white"
             />
             <StarsBackground className="absolute inset-0 z-0" />
             {/* 3D Background Layer - Absolute and Uncapped */}
-            <div className="absolute inset-y-0 right-0 w-full lg:w-[65%] h-full hidden lg:block z-10">
+            <div className="absolute -top-[25%] right-0 w-full lg:w-[65%] h-[150%] hidden lg:block z-10 pointer-events-none">
                 <Hero3D />
             </div>
 
