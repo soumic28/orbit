@@ -3,6 +3,7 @@ import React, { useState, useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Points, PointMaterial } from "@react-three/drei";
 import * as THREE from "three";
+import { cn } from "@/lib/utils";
 
 const StarField = (props: any) => {
     const ref = useRef<THREE.Points>(null);
@@ -46,9 +47,13 @@ const StarField = (props: any) => {
     );
 };
 
-export const StarsBackground = () => {
+export const StarsBackground = ({
+    className,
+}: {
+    className?: string;
+}) => {
     return (
-        <div className="fixed inset-0 z-[50] w-full h-full pointer-events-none">
+        <div className={cn("fixed inset-0 z-[50] w-full h-full pointer-events-none", className)}>
             <Canvas
                 camera={{ position: [0, 0, 1] }}
                 className="pointer-events-none"
