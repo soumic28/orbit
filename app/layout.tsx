@@ -13,6 +13,11 @@ const dmSerif = DM_Serif_Display({
 export const metadata: Metadata = {
   title: "Orbitdesk | Your Mission OS",
   description: "Crew-based workspace where Operations and IntelDeck work as one.",
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({

@@ -39,9 +39,11 @@ export const Navbar = () => {
             <div className="w-full h-14 flex items-center justify-between px-4">
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 group">
-                    <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-white to-white/50 flex items-center justify-center">
-                        <div className="h-3 w-3 rounded-full bg-black" />
-                    </div>
+                    <img
+                        src="/logo.png"
+                        alt="Orbitdesk Logo"
+                        className="h-8 w-8 object-contain"
+                    />
                     <span className="font-medium text-white tracking-tight group-hover:text-white/80 transition-colors">
                         Orbitdesk
                     </span>
