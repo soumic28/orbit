@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
@@ -16,9 +16,27 @@ export const Navbar = () => {
         { name: "Support", href: "/support" },
     ];
 
+    const { scrollY } = useScroll();
+
+    // Scroll Animations
+    const width = useTransform(scrollY, [0, 100], ["90%", "50%"]);
+    const backgroundColor = useTransform(scrollY, [0, 100], ["rgba(0,0,0,0)", "rgba(0,0,0,0.5)"]);
+    const backdropFilter = useTransform(scrollY, [0, 100], ["blur(0px)", "blur(12px)"]);
+    const borderColor = useTransform(scrollY, [0, 100], ["rgba(255,255,255,0)", "rgba(255,255,255,0.15)"]);
+    const top = useTransform(scrollY, [0, 100], ["0px", "16px"]);
+
     return (
-        <nav className="fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-black/50 backdrop-blur-xl">
-            <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <motion.nav
+            style={{
+                width,
+                backgroundColor,
+                backdropFilter,
+                borderColor,
+                top
+            }}
+            className="fixed inset-x-0 mx-auto z-50 border rounded-full px-2"
+        >
+            <div className="w-full h-14 flex items-center justify-between px-4">
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 group">
                     <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-white to-white/50 flex items-center justify-center">
@@ -73,8 +91,8 @@ export const Navbar = () => {
                     <motion.div
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: "auto" }}
-                        exit={{ opacity: 0, height: 0 }}
-                        className="md:hidden border-t border-white/5 bg-black"
+                        exit={{ opacity: 0, height: 0, scale: 0.95 }}
+                        className="absolute top-16 left-0 right-0 bg-black/90 backdrop-blur-xl border border-white/10 rounded-2xl overflow-hidden mx-2"
                     >
                         <div className="flex flex-col p-6 gap-4">
                             {navLinks.map((link) => (
@@ -104,6 +122,6 @@ export const Navbar = () => {
                     </motion.div>
                 )}
             </AnimatePresence>
-        </nav>
+        </motion.nav>
     );
 };
